@@ -1,0 +1,241 @@
+/* 
+الموقع خاص بتعلم اساسيات لغة Html5
+النسخة الاولى 
+المالك أحمد ناصر 
+جامعة الاقصى غزة
+
+*/
+
+
+body {
+    /* background: radial-gradient(circle, black, white);  تدرج دائري  */
+    /* background: linear-gradient(black, white);  تدرج عادي  */
+    background: url(../images/bodybg2.jpg);
+    color: 000305;
+    font-size: 87%;
+    font-family: Arial, 'Lucida Sans Unicode ', sans-serif;
+    line-height: 1.5;
+    text-align: left;
+
+}
+
+a {
+    text-decoration: none;
+
+}
+
+a.link,
+a:visited {
+    color: #e74c3c;
+}
+
+a:hover,
+a:active {
+    color: #f58233;
+}
+
+.body {
+    width: 70%;
+    margin: 10px auto;
+    clear: both;
+}
+
+/* --------------------------------------------------------main header------------------------------------------------------------------ */
+.mainheader img {
+    width: 100%;
+
+    /* لتحكم في الصةرة 100 من حجم ابو الصورة الي فوق  */
+}
+
+.mainheader nav {
+    background-color: #e74c3c;
+    height: 40px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+
+}
+
+.mainheader nav ul {
+    text-align: center;
+    list-style: none;
+    margin: 0px auto;
+}
+
+
+
+.mainheader nav ul li {
+    display: inline;
+}
+
+.mainheader a:link,
+.mainheader a:visited {
+    color: white;
+    padding: 10px 40px;
+    display: inline-block;
+    height: 20px;
+}
+
+
+.mainheader a:hover,
+.mainheader a:active {
+    color: white;
+    background-color: #f58233;
+    text-shadow: none;
+}
+
+/*  الصورة والصورة الرئيسيىة /*
+/* --------------------------------------------------------main content------------------------------------------------------------------ */
+.maincontent {
+    width: 70%;
+    float: left;
+}
+
+.top-content {
+    background-color: #fff;
+    padding: 3%;
+    margin-top: 3%;
+    /*   لفصل السكشينات*/
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+
+
+}
+
+.post-content {
+    display: block;
+
+}
+
+.post-info {
+    font-size: 90%;
+    color: #999;
+    font-style: italic;
+    margin-top: -20px;
+}
+
+.post-img {
+    width: 100%;
+
+}
+
+figure {
+    margin: 25px;
+    font-size: 80%;
+    color: #999;
+    /*  لون رمادي */
+}
+
+/* --------------------------------------------------------------الجزء الخاص بالفيديو العادي ------------------------------------------------------------ */
+#video1 {
+    width: 100%;
+}
+
+/* --------------------------------------------------------asidebar------------------------------------------------------------------ */
+.theasidebar {
+    width: 24%;
+    float: left;
+    margin: 2% 0 0 2%;
+    background-color: white;
+    padding: 2%;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+
+}
+
+.theasidebar h1 {
+    font-size: large;
+}
+
+/* --------------------------------------------------------footer------------------------------------------------------------------ */
+.footer {
+    width: 100%;
+    float: left;
+    margin-top: 20px;
+    background-color: #e74c3c;
+    height: 75px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+}
+
+.footer p {
+    text-align: center;
+    color: white;
+    width: 100%;
+}
+
+
+/* --------------------------------------------------------عمل تفاصيل المقالة------------------------------------------------------------------ */
+.S {
+    border: solid;
+    color: rgba(0, 0, 255, 0.5)
+}
+
+/* ----------------------------------------------------------------تنسيق الموقع ليناسب جميع أنواع الهواتف ------------------------------------------------------------ */
+
+@media screen and (max-width : 480px) {
+
+    .body {
+        width: 90%;
+        font-size: 95%;
+    }
+
+
+
+    /* --------------------------------------------------------mainheader------------------------------------------------------------------ */
+
+    .mainheader nav {
+        height: 160px;
+
+    }
+
+    .mainheader nav ul {
+        width: 100%;
+        padding: 0px;
+    }
+
+    .mainheader nav ul li {
+        display: inline;
+    }
+
+    .mainheader a:link,
+    .mainheader a:visited {
+        display: block;
+    }
+
+    .mainheader a:hover,
+    .mainheader a:active {
+        color: white;
+        background-color: #f58233;
+        text-shadow: none;
+    }
+
+    /* --------------------------------------------------------maincontent------------------------------------------------------------------ */
+
+    .maincontent {
+        width: 100%;
+    }
+
+    /* ----------------------------------------------------------------theasidebar------------------------------------------------------------- */
+
+    .theasidebar {
+        width: 94%;
+    }
+}
+
+/* ----------------------------------------------------------------تنسيق الموقع ليناسب جميع أنواع الايباد ------------------------------------------------------------ */
+@media screen and (max-width : 680px) {
+    .body {
+        width: 90%;
+        font-size: 95%;
+    }
+
+    .mainheader nav {
+        height: 160px;
+
+    }
+
+}
